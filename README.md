@@ -49,3 +49,11 @@ dynamic Excel dashboard for a real metal furniture company: best and worst selle
 dynamic Excel sales dashboard for products, sales reps, branches and monthly trends
 
 [![TechTrend Sales Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/techtrend-sales-dashboard/main/techtrend-dashboard.png)](https://github.com/AhmedGamal-jemmy/techtrend-sales-dashboard)
+
+## Web Scraping & Automation
+
+### Python Job Board Scraper (dynamic)
+
+Python web scraping project: pulls every open job from python.org/jobs into a clean CSV, with data cleaning, a documented notebook and the exported dataset.
+
+[![Python Job Board Scraper](https://raw.githubusercontent.com/AhmedGamal-jemmy/python-job-board-scraper/main/images/01-job-board-page.jpg)](https://github.com/AhmedGamal-jemmy/python-job-board-scraper)
