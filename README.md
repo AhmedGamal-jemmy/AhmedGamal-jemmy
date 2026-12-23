@@ -1,0 +1,17 @@
+# Ahmed Gamal
+
+Data analyst and graphic designer based in Giza, Egypt.
+
+I hold a BSc in Statistics and Computer Science from Ain Shams University. Over the past year I have delivered dashboards, KPI tracking and reporting for organisations in Egypt and Saudi Arabia, working with Power BI, Tableau, Excel, SQL and Python. I have also built smaller projects in web scraping and automation.
+
+Alongside this, I have four years of freelance design experience across branding, social media content, book covers and print.
+
+My work combines analytical rigour with visual clarity.
+
+**Portfolio:** [Website](https://bold-flower-8ba9.ag0197575.workers.dev/) · [Behance](https://www.behance.net/ahmedgamal596)
+
+**Tools:** Power BI · Tableau · Excel · SQL · Python · Photoshop · Illustrator · Figma
+
+## Projects
+
+- [Restaurant Sales Dashboard](https://github.com/AhmedGamal-jemmy/restaurant-sales-dashboard) — Power BI dashboard covering menu, orders, customers and operations
