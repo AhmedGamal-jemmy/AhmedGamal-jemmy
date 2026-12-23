@@ -14,6 +14,12 @@ My work combines analytical rigour with visual clarity.
 
 ## Projects
 
+### QNB Bank Dashboard (dynamic)
+
+Power BI banking analytics dashboard: executive KPIs, customer segmentation and transaction analysis
+
+[![QNB Bank Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/qnb-bank-dashboard/main/images/overview.png)](https://github.com/AhmedGamal-jemmy/qnb-bank-dashboard)
+
 ### Restaurant Sales Dashboard (dynamic)
 
 Power BI dashboard covering menu, orders, customers and operations
