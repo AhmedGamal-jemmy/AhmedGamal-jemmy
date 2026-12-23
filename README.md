@@ -1,7 +1,5 @@
 # Ahmed Gamal
 
-<img align="right" width="200" src="profile.jpg" />
-
 Data analyst and graphic designer based in Giza, Egypt.
 
 I hold a BSc in Statistics and Computer Science from Ain Shams University. Over the past year I have delivered dashboards, KPI tracking and reporting for organisations in Egypt and Saudi Arabia, working with Power BI, Tableau, Excel, SQL and Python. I have also built smaller projects in web scraping and automation.
