@@ -14,9 +14,38 @@ My work combines analytical rigour with visual clarity.
 
 ## Projects
 
-- [Restaurant Sales Dashboard](https://github.com/AhmedGamal-jemmy/restaurant-sales-dashboard) — Power BI dashboard covering menu, orders, customers and operations
-- [Smart Watch Comparison Dashboard](https://github.com/AhmedGamal-jemmy/smart-watch-dashboard) — Power BI comparison of connectivity, battery and health features across Huawei, Samsung and Xiaomi
-- [Salla Call Center Dashboard](https://github.com/AhmedGamal-jemmy/salla-call-center-dashboard) — Power BI operations dashboard on real call center data: handled calls, abandon rate, service level and agent performance
-- [Pharmacy Inventory Dashboard](https://github.com/AhmedGamal-jemmy/pharmacy-dashboard) — Arabic-language Power BI dashboard for pharmacy stock, product value and supplier breakdowns, with a decomposition tree for drill-down
-- [Misuo Furniture Sales Dashboard](https://github.com/AhmedGamal-jemmy/misuo-furniture-dashboard) — dynamic Excel dashboard for a real metal furniture company: best and worst sellers, sales by area and platform, delivery performance
-- [TechTrend Sales Dashboard](https://github.com/AhmedGamal-jemmy/techtrend-sales-dashboard) — dynamic Excel sales dashboard for products, sales reps, branches and monthly trends
+### Restaurant Sales Dashboard (dynamic)
+
+Power BI dashboard covering menu, orders, customers and operations
+
+[![Restaurant Sales Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/restaurant-sales-dashboard/main/images/overview.png)](https://github.com/AhmedGamal-jemmy/restaurant-sales-dashboard)
+
+### Smart Watch Comparison Dashboard (dynamic)
+
+Power BI comparison of connectivity, battery and health features across Huawei, Samsung and Xiaomi
+
+[![Smart Watch Comparison Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/smart-watch-dashboard/main/images/connectivity.png)](https://github.com/AhmedGamal-jemmy/smart-watch-dashboard)
+
+### Salla Call Center Dashboard (dynamic)
+
+Power BI operations dashboard on real call center data: handled calls, abandon rate, service level and agent performance
+
+[![Salla Call Center Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/salla-call-center-dashboard/main/images/overview.png)](https://github.com/AhmedGamal-jemmy/salla-call-center-dashboard)
+
+### Pharmacy Inventory Dashboard (dynamic)
+
+Arabic-language Power BI dashboard for pharmacy stock, product value and supplier breakdowns, with a decomposition tree for drill-down
+
+[![Pharmacy Inventory Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/pharmacy-dashboard/main/images/overview.png)](https://github.com/AhmedGamal-jemmy/pharmacy-dashboard)
+
+### Misuo Furniture Sales Dashboard (dynamic)
+
+dynamic Excel dashboard for a real metal furniture company: best and worst sellers, sales by area and platform, delivery performance
+
+[![Misuo Furniture Sales Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/misuo-furniture-dashboard/main/misuo-dashboard.png)](https://github.com/AhmedGamal-jemmy/misuo-furniture-dashboard)
+
+### TechTrend Sales Dashboard (dynamic)
+
+dynamic Excel sales dashboard for products, sales reps, branches and monthly trends
+
+[![TechTrend Sales Dashboard](https://raw.githubusercontent.com/AhmedGamal-jemmy/techtrend-sales-dashboard/main/techtrend-dashboard.png)](https://github.com/AhmedGamal-jemmy/techtrend-sales-dashboard)
