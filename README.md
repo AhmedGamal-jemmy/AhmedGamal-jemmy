@@ -17,3 +17,4 @@ My work combines analytical rigour with visual clarity.
 ## Projects
 
 - [Restaurant Sales Dashboard](https://github.com/AhmedGamal-jemmy/restaurant-sales-dashboard) — Power BI dashboard covering menu, orders, customers and operations
+- [Smart Watch Comparison Dashboard](https://github.com/AhmedGamal-jemmy/smart-watch-dashboard) — Power BI comparison of connectivity, battery and health features across Huawei, Samsung and Xiaomi
