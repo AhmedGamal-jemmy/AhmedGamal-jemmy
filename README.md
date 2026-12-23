@@ -1,3 +1,5 @@
+<img align="right" width="200" src="profile.jpg" />
+
 # Ahmed Gamal
 
 Data analyst and graphic designer based in Giza, Egypt.
